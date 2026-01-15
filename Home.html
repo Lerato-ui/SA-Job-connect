@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SA Job Portal - Connect Employers & Talent</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    
+    <header>
+        <div class="container header-container">
+            <div class="container header-container">
+            <div class="logo">
+    <div class="gradient-handshake-logo">
+        <div class="gradient-flag-bg"></div>
+        <i class="fas fa-handshake gradient-handshake-icon"></i>
+    </div>
+    <div class="logo-text">
+        <h1>JOB CONNECT</h1>
+        <span>SOUTH AFRICAN EMPLOYMENT PORTAL</span>
+    </div>
+</div>
+            
+            
+            <nav class="desktop-nav">
+                <ul>
+                    <li><a href="Home.html" class="active">Home</a></li>
+                    <li><a href="post-job.html">Post a Job</a></li>
+                    <li><a href="find-candidates.html">Find Candidates</a></li>
+                    <li><a href="upload-resume.html">Upload Resume</a></li>
+                    <li><a href="find-jobs.html">Find Jobs</a></li>
+                </ul>
+            </nav>
+            
+            
+            <div class="user-menu">
+                <button class="user-btn" id="userBtn">
+                    <i class="fas fa-user"></i>
+                    <span>Account</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="user-dropdown" id="userDropdown">
+                    <a href="login.html"><i class="fas fa-sign-in-alt"></i> Login</a>
+                    <a href="login.html"><i class="fas fa-user-plus"></i> Sign Up</a>
+                    <hr>
+                    <a href="#"><i class="fas fa-user-circle"></i> My Profile</a>
+                    <a href="#"><i class="fas fa-briefcase"></i> My Jobs</a>
+                    <a href="#"><i class="fas fa-cog"></i> Settings</a>
+                    <a href="#"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                </div>
+            </div>
+            
+            
+            <button class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        
+        
+        <nav class="mobile-nav" id="mobileNav">
+            <ul>
+                <li><a href="Home.html" class="active">Home</a></li>
+                <li><a href="post-job.html">Post a Job</a></li>
+                <li><a href="find-candidates.html">Find Candidates</a></li>
+                <li><a href="upload-resume.html">Upload Resume</a></li>
+                <li><a href="find-jobs.html">Find Jobs</a></li>
+                <li><a href="login.html"><i class="fas fa-sign-in-alt"></i> Login</a></li>
+                <li><a href="login.html"><i class="fas fa-user-plus"></i> Sign Up</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    
+    <section class="hero">
+        <div class="container">
+            <h2>Connecting South African Talent with Employers</h2>
+            <p>Find your dream job or the perfect candidate for your vacancy. Our platform focuses on South African employment opportunities and simplifies the hiring process for both employers and job seekers.</p>
+            <div class="cta-buttons">
+                <a href="post-job.html" class="btn btn-primary">Post a Job Vacancy</a>
+                <a href="upload-resume.html" class="btn btn-secondary">Upload Your Resume</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container">
+        
+        <section class="content-section">
+            <h2 class="section-title">How It Works</h2>
+            <div class="features">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>For Employers</h3>
+                    <p>Post job vacancies, search for qualified candidates, and manage applications all in one place. Our platform is tailored for South African businesses.</p>
+                    <a href="post-job.html" class="btn-link">Post a Job →</a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>For Job Seekers</h3>
+                    <p>Upload your resume with standard fonts, search for jobs across South Africa, and apply directly to employers.</p>
+                    <a href="upload-resume.html" class="btn-link">Upload Resume →</a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>South African Focus</h3>
+                    <p>We focus on local credentials, qualifications, and job markets. Find opportunities in all nine provinces from Cape Town to Johannesburg.</p>
+                    <a href="find-jobs.html" class="btn-link">Browse Jobs →</a>
+                </div>
+            </div>
+
+            
+            <div class="section-header">
+                <h2 class="section-title">Recent Job Vacancies</h2>
+                <a href="find-jobs.html" class="view-all">View All Jobs</a>
+            </div>
+            
+            <div class="job-listings">
+                
+                <div class="job-card">
+                    <div class="job-type-badge">Full-time</div>
+                    <h3>Financial Analyst</h3>
+                    <div class="job-meta">
+                        <span><i class="fas fa-building"></i> Cape Town Investments</span>
+                        <span><i class="fas fa-map-marker-alt"></i> Western Cape</span>
+                        <span><i class="fas fa-money-bill-wave"></i> R45,000 - R60,000</span>
+                    </div>
+                    <p class="job-description">We are looking for a financial analyst with strong analytical skills and 3+ years experience in investment analysis.</p>
+                    <div class="job-actions">
+                        <a href="#" class="btn btn-primary">Apply Now</a>
+                        <span class="post-date">Posted 2 days ago</span>
+                    </div>
+                </div>
+                
+                
+                <div class="job-card">
+                    <div class="job-type-badge remote">Remote</div>
+                    <h3>Software Developer</h3>
+                    <div class="job-meta">
+                        <span><i class="fas fa-building"></i> Johannesburg Tech Solutions</span>
+                        <span><i class="fas fa-map-marker-alt"></i> Gauteng</span>
+                        <span><i class="fas fa-money-bill-wave"></i> R35,000 - R50,000</span>
+                    </div>
+                    <p class="job-description">Join our team developing innovative solutions for South African businesses. Experience with JavaScript and Python required.</p>
+                    <div class="job-actions">
+                        <a href="#" class="btn btn-primary">Apply Now</a>
+                        <span class="post-date">Posted 3 days ago</span>
+                    </div>
+                </div>
+                
+                
+                <div class="job-card">
+                    <div class="job-type-badge">Full-time</div>
+                    <h3>Marketing Manager</h3>
+                    <div class="job-meta">
+                        <span><i class="fas fa-building"></i> Durban Marketing Agency</span>
+                        <span><i class="fas fa-map-marker-alt"></i> KwaZulu-Natal</span>
+                        <span><i class="fas fa-money-bill-wave"></i> R40,000 - R55,000</span>
+                    </div>
+                    <p class="job-description">Lead our marketing team and develop campaigns for major South African brands. Minimum 5 years experience required.</p>
+                    <div class="job-actions">
+                        <a href="#" class="btn btn-primary">Apply Now</a>
+                        <span class="post-date">Posted 5 days ago</span>
+                    </div>
+                </div>
+            </div>
+            
+            
+            <div class="section-header">
+                <h2 class="section-title">Featured Candidates</h2>
+                <a href="find-candidates.html" class="view-all">View All Candidates</a>
+            </div>
+            
+            <div class="candidate-listings">
+                
+                <div class="candidate-card">
+                    <div class="candidate-header">
+                        <div class="candidate-avatar">TN</div>
+                        <div class="candidate-info">
+                            <h3>Thandiwe Nkosi</h3>
+                            <p>Marketing Specialist</p>
+                            <p><i class="fas fa-map-marker-alt"></i> Johannesburg, Gauteng</p>
+                        </div>
+                    </div>
+                    <div class="skills">
+                        <span class="skill-tag">Digital Marketing</span>
+                        <span class="skill-tag">Social Media</span>
+                        <span class="skill-tag">Content Strategy</span>
+                        <span class="skill-tag">SEO</span>
+                    </div>
+                    <p><strong>Qualifications:</strong> BCom Marketing, Google Ads Certified</p>
+                    <p><strong>Experience:</strong> 4 years</p>
+                    <a href="#" class="btn btn-secondary">View Profile</a>
+                </div>
+                
+                
+                <div class="candidate-card">
+                    <div class="candidate-header">
+                        <div class="candidate-avatar">SP</div>
+                        <div class="candidate-info">
+                            <h3>Siyabonga Patel</h3>
+                            <p>Software Engineer</p>
+                            <p><i class="fas fa-map-marker-alt"></i> Cape Town, Western Cape</p>
+                        </div>
+                    </div>
+                    <div class="skills">
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">AWS</span>
+                    </div>
+                    <p><strong>Qualifications:</strong> BSc Computer Science, AWS Certified</p>
+                    <p><strong>Experience:</strong> 6 years</p>
+                    <a href="#" class="btn btn-secondary">View Profile</a>
+                </div>
+                
+                
+                <div class="candidate-card">
+                    <div class="candidate-header">
+                        <div class="candidate-avatar">LV</div>
+                        <div class="candidate-info">
+                            <h3>Jacobeth van der Merwe</h3>
+                            <p>Financial Accountant</p>
+                            <p><i class="fas fa-map-marker-alt"></i> Pretoria, Gauteng</p>
+                        </div>
+                    </div>
+                    <div class="skills">
+                        <span class="skill-tag">SA Taxation</span>
+                        <span class="skill-tag">Financial Reporting</span>
+                        <span class="skill-tag">SAGE</span>
+                        <span class="skill-tag">Excel Advanced</span>
+                    </div>
+                    <p><strong>Qualifications:</strong> BCom Accounting, SAIPA Articles Completed</p>
+                    <p><strong>Experience:</strong> 3 years</p>
+                    <a href="#" class="btn btn-secondary">View Profile</a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>SA Job Portal</h3>
+                    <p>Connecting South African employers with talented candidates across all nine provinces.</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/"><i class="fab fa-facebook"></i></a>
+                        <a href="https://x.com/"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.linkedin.com/"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>For Job Seekers</h3>
+                    <ul>
+                        <li><a href="find-jobs.html">Search Jobs</a></li>
+                        <li><a href="upload-resume.html">Upload Resume</a></li>
+                        <li><a href="#">Career Advice</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>For Employers</h3>
+                    <ul>
+                        <li><a href="post-job.html">Post a Job</a></li>
+                        <li><a href="find-candidates.html">Search Candidates</a></li>
+                        <li><a href="#">Employer Resources</a></li>
+                        <li><a href="#">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> 011 234 5678</li>
+                        <li><i class="fas fa-envelope"></i> info@sajobportal.co.za</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Johannesburg, Gauteng</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Cape Town, Western Cape</li>
+                    </ul>
+                </div>
+            </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 SA Job Portal. All rights reserved. | Promoting employment across South Africa|Made by Lerato Lekganyane</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Candidates - SA Job Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    
+    <header>
+        <div class="container header-container">
+            <div class="container header-container">
+            <div class="logo">
+    <div class="gradient-handshake-logo">
+        <div class="gradient-flag-bg"></div>
+        <i class="fas fa-handshake gradient-handshake-icon"></i>
+    </div>
+    <div class="logo-text">
+        <h1>JOB CONNECT</h1>
+        <span>SOUTH AFRICAN EMPLOYMENT PORTAL</span>
+    </div>
+</div>
+            
+            
+            <nav class="desktop-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="post-job.html">Post a Job</a></li>
+                    <li><a href="find-candidates.html" class="active">Find Candidates</a></li>
+                    <li><a href="upload-resume.html">Upload Resume</a></li>
+                    <li><a href="find-jobs.html">Find Jobs</a></li>
+                </ul>
+            </nav>
+            
+            
+            <div class="user-menu">
+                <button class="user-btn" id="userBtn">
+                    <i class="fas fa-user"></i>
+                    <span>Account</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="user-dropdown" id="userDropdown">
+                    <a href="login.html"><i class="fas fa-sign-in-alt"></i> Login</a>
+                    <a href="login.html"><i class="fas fa-user-plus"></i> Sign Up</a>
+                    <hr>
+                    <a href="#"><i class="fas fa-user-circle"></i> My Profile</a>
+                    <a href="#"><i class="fas fa-briefcase"></i> My Jobs</a>
+                    <a href="#"><i class="fas fa-cog"></i> Settings</a>
+                    <a href="#"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                </div>
+            </div>
+            
+            
+            <button class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        
+        
+        <nav class="mobile-nav" id="mobileNav">
+            <ul>
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="post-job.html">Post a Job</a></li>
+                <li><a href="find-candidates.html" class="active">Find Candidates</a></li>
+                <li><a href="upload-resume.html">Upload Resume</a></li>
+                <li><a href="find-jobs.html">Find Jobs</a></li>
+                <li><a href="login.html"><i class="fas fa-sign-in-alt"></i> Login</a></li>
+                <li><a href="login.html"><i class="fas fa-user-plus"></i> Sign Up</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <div class="container">
+        <section class="content-section">
+            <h1 class="section-title">Find Qualified Candidates</h1>
+            <p style="text-align: center; margin-bottom: 40px; color: #666; max-width: 800px; margin-left: auto; margin-right: auto;">
+                Search through our database of talented South African professionals. Filter by skills, location, experience, and qualifications.
+            </p>
+            
+            
+            <div class="form-container">
+                <form id="searchForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="searchSkills">Skills or Keywords</label>
+                            <input type="text" id="searchSkills" class="form-control" placeholder="e.g. marketing, accounting, engineering">
+                        </div>
+                        <div class="form-group">
+                            <label for="searchLocation">Location</label>
+                            <select id="searchLocation" class="form-control">
+                                <option value="">Any Location</option>
+                                <option value="gauteng">Gauteng</option>
+                                <option value="western-cape">Western Cape</option>
+                                <option value="kwazulu-natal">KwaZulu-Natal</option>
+                                <option value="eastern-cape">Eastern Cape</option>
+                                <option value="limpopo">Limpopo</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="searchExperience">Experience Level</label>
+                            <select id="searchExperience" class="form-control">
+                                <option value="">Any Experience</option>
+                                <option value="entry">Entry Level (0-2 years)</option>
+                                <option value="mid">Mid Level (3-5 years)</option>
+                                <option value="senior">Senior Level (5+ years)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="searchQualification">Minimum Qualification</label>
+                            <select id="searchQualification" class="form-control">
+                                <option value="">Any Qualification</option>
+                                <option value="matric">Matric</option>
+                                <option value="diploma">Diploma</option>
+                                <option value="degree">Degree</option>
+                                <option value="postgrad">Postgraduate</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="searchIndustry">Industry</label>
+                        <select id="searchIndustry" class="form-control">
+                            <option value="">Any Industry</option>
+                            <option value="it">Information Technology</option>
+                            <option value="finance">Finance & Accounting</option>
+                            <option value="healthcare">Healthcare</option>
+                            <option value="education">Education</option>
+                            <option value="engineering">Engineering</option>
+                            <option value="marketing">Marketing</option>
+                            <option value="sales">Sales</option>
+                        </select>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" style="width: 100%; padding: 15px; font-size: 18px;">
+                        <i class="fas fa-search"></i> Search Candidates
+                    </button>
+                </form>
+            </div>
+            
+            <!-- Search Results -->
+            <div class="search-results">
+                <div class="results-header">
+                    <h2 class="section-title" style="margin-bottom: 0;">Available Candidates</h2>
+                    <div class="results-count">6 candidates found</div>
+                </div>
+                
+                <div class="candidate-listings">
+                    <!-- Candidate listings will be loaded by JavaScript -->
+                </div>
+            </div>
+        </section>
+    </div>
+
+    
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>SA Job Portal</h3>
+                    <p>Connecting South African employers with talented candidates across all nine provinces.</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/"><i class="fab fa-facebook"></i></a>
+                        <a href="https://x.com/"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.linkedin.com/"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>For Job Seekers</h3>
+                    <ul>
+                        <li><a href="find-jobs.html">Search Jobs</a></li>
+                        <li><a href="upload-resume.html">Upload Resume</a></li>
+                        <li><a href="#">Career Advice</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>For Employers</h3>
+                    <ul>
+                        <li><a href="post-job.html">Post a Job</a></li>
+                        <li><a href="find-candidates.html">Search Candidates</a></li>
+                        <li><a href="#">Employer Resources</a></li>
+                        <li><a href="#">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> 011 234 5678</li>
+                        <li><i class="fas fa-envelope"></i> info@sajobportal.co.za</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Johannesburg, Gauteng</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Cape Town, Western Cape</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 SA Job Portal. All rights reserved. | Promoting employment across South Africa|Made by Lerato Lekganyane</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Jobs - SA Job Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+    <div class="gradient-handshake-logo">
+        <div class="gradient-flag-bg"></div>
+        <i class="fas fa-handshake gradient-handshake-icon"></i>
+    </div>
+    <div class="logo-text">
+        <h1>JOB CONNECT</h1>
+        <span>SOUTH AFRICAN EMPLOYMENT PORTAL</span>
+    </div>
+</div>
+            
+            
+            <nav class="desktop-nav">
+                <ul>
+                    <li><a href="Home.html">Home</a></li>
+                    <li><a href="post-job.html">Post a Job</a></li>
+                    <li><a href="find-candidates.html">Find Candidates</a></li>
+                    <li><a href="upload-resume.html">Upload Resume</a></li>
+                    <li><a href="find-jobs.html" class="active">Find Jobs</a></li>
+                </ul>
+            </nav>
+            
+            
+            <div class="user-menu">
+                <button class="user-btn" id="userBtn">
+                    <i class="fas fa-user"></i>
+                    <span>Account</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="user-dropdown" id="userDropdown">
+                    <a href="login.html"><i class="fas fa-sign-in-alt"></i> Login</a>
+                    <a href="login.html"><i class="fas fa-user-plus"></i> Sign Up</a>
+                    <hr>
+                    <a href="#"><i class="fas fa-user-circle"></i> My Profile</a>
+                    <a href="#"><i class="fas fa-briefcase"></i> My Jobs</a>
+                    <a href="#"><i class="fas fa-cog"></i> Settings</a>
+                    <a href="#"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                </div>
+            </div>
+            
+            
+            <button class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        
+        
+        <nav class="mobile-nav" id="mobileNav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="post-job.html">Post a Job</a></li>
+                <li><a href="find-candidates.html">Find Candidates</a></li>
+                <li><a href="upload-resume.html">Upload Resume</a></li>
+                <li><a href="find-jobs.html" class="active">Find Jobs</a></li>
+                <li><a href="login.html"><i class="fas fa-sign-in-alt"></i> Login</a></li>
+                <li><a href="login.html"><i class="fas fa-user-plus"></i> Sign Up</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    
+    <div class="container">
+        <section class="content-section">
+            <h1 class="section-title">Find Your Dream Job</h1>
+            <p style="text-align: center; margin-bottom: 40px; color: #666; max-width: 800px; margin-left: auto; margin-right: auto;">
+                Browse through hundreds of job opportunities across South Africa. Filter by location, industry, salary, and job type.
+            </p>
+            
+           
+            <div class="form-container">
+                <form id="jobSearchForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="jobKeywords">Job Title or Keywords</label>
+                            <input type="text" id="jobKeywords" class="form-control" placeholder="e.g. teacher, nurse, engineer">
+                        </div>
+                        <div class="form-group">
+                            <label for="jobLocation">Location</label>
+                            <select id="jobLocation" class="form-control">
+                                <option value="">Any Location</option>
+                                <option value="gauteng">Gauteng</option>
+                                <option value="western-cape">Western Cape</option>
+                                <option value="kwazulu-natal">KwaZulu-Natal</option>
+                                <option value="eastern-cape">Eastern Cape</option>
+                                <option value="limpopo">Limpopo</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="jobCategory">Job Category</label>
+                            <select id="jobCategory" class="form-control">
+                                <option value="">Any Category</option>
+                                <option value="it">Information Technology</option>
+                                <option value="finance">Finance & Accounting</option>
+                                <option value="healthcare">Healthcare</option>
+                                <option value="education">Education</option>
+                                <option value="engineering">Engineering</option>
+                                <option value="marketing">Marketing</option>
+                                <option value="sales">Sales</option>
+                                <option value="admin">Administration</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="jobTypeFilter">Job Type</label>
+                            <select id="jobTypeFilter" class="form-control">
+                                <option value="">Any Type</option>
+                                <option value="full-time">Full-time</option>
+                                <option value="part-time">Part-time</option>
+                                <option value="contract">Contract</option>
+                                <option value="remote">Remote</option>
+                                <option value="internship">Internship</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="minSalary">Minimum Salary (ZAR)</label>
+                            <input type="number" id="minSalary" class="form-control" placeholder="e.g. 20000">
+                        </div>
+                        <div class="form-group">
+                            <label for="experienceFilter">Experience Level</label>
+                            <select id="experienceFilter" class="form-control">
+                                <option value="">Any Level</option>
+                                <option value="entry">Entry Level</option>
+                                <option value="mid">Mid Level</option>
+                                <option value="senior">Senior Level</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" style="width: 100%; padding: 15px; font-size: 18px;">
+                        <i class="fas fa-search"></i> Search Jobs
+                    </button>
+                </form>
+            </div>
+            
+            <!-- Job Listings -->
+            <div class="search-results">
+                <div class="results-header">
+                    <h2 class="section-title" style="margin-bottom: 0;">Available Jobs</h2>
+                    <div class="results-count">6 jobs found</div>
+                </div>
+                
+                <div class="job-listings">
+                    <!-- Job listings will be loaded by JavaScript -->
+                </div>
+            </div>
+        </section>
+    </div>
+
+    
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>SA Job Portal</h3>
+                    <p>Connecting South African employers with talented candidates across all nine provinces.</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/"><i class="fab fa-facebook"></i></a>
+                        <a href="https://x.com/"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.linkedin.com/"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>For Job Seekers</h3>
+                    <ul>
+                        <li><a href="find-jobs.html">Search Jobs</a></li>
+                        <li><a href="upload-resume.html">Upload Resume</a></li>
+                        <li><a href="#">Career Advice</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>For Employers</h3>
+                    <ul>
+                        <li><a href="post-job.html">Post a Job</a></li>
+                        <li><a href="find-candidates.html">Search Candidates</a></li>
+                        <li><a href="#">Employer Resources</a></li>
+                        <li><a href="#">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> 011 234 5678</li>
+                        <li><i class="fas fa-envelope"></i> info@sajobportal.co.za</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Johannesburg, Gauteng</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Cape Town, Western Cape</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 SA Job Portal. All rights reserved. | Promoting employment across South Africa|Made by Lerato Lekganyane</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload Resume - SA Job Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    
+    <header>
+        <div class="container header-container">
+            <div class="container header-container">
+            <div class="logo">
+    <div class="gradient-handshake-logo">
+        <div class="gradient-flag-bg"></div>
+        <i class="fas fa-handshake gradient-handshake-icon"></i>
+    </div>
+    <div class="logo-text">
+        <h1>JOB CONNECT</h1>
+        <span>SOUTH AFRICAN EMPLOYMENT PORTAL</span>
+    </div>
+</div>
+            
+            
+            <nav class="desktop-nav">
+                <ul>
+                    <li><a href="Home.html">Home</a></li>
+                    <li><a href="post-job.html">Post a Job</a></li>
+                    <li><a href="find-candidates.html">Find Candidates</a></li>
+                    <li><a href="upload-resume.html" class="active">Upload Resume</a></li>
+                    <li><a href="find-jobs.html">Find Jobs</a></li>
+                </ul>
+            </nav>
+            
+            
+            <div class="user-menu">
+                <button class="user-btn" id="userBtn">
+                    <i class="fas fa-user"></i>
+                    <span>Account</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="user-dropdown" id="userDropdown">
+                    <a href="login.html"><i class="fas fa-sign-in-alt"></i> Login</a>
+                    <a href="login.html"><i class="fas fa-user-plus"></i> Sign Up</a>
+                    <hr>
+                    <a href="#"><i class="fas fa-user-circle"></i> My Profile</a>
+                    <a href="#"><i class="fas fa-briefcase"></i> My Jobs</a>
+                    <a href="#"><i class="fas fa-cog"></i> Settings</a>
+                    <a href="#"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                </div>
+            </div>
+            
+            
+            <button class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        
+        
+        <nav class="mobile-nav" id="mobileNav">
+            <ul>
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="post-job.html">Post a Job</a></li>
+                <li><a href="find-candidates.html">Find Candidates</a></li>
+                <li><a href="upload-resume.html" class="active">Upload Resume</a></li>
+                <li><a href="find-jobs.html">Find Jobs</a></li>
+                <li><a href="login.html"><i class="fas fa-sign-in-alt"></i> Login</a></li>
+                <li><a href="login.html"><i class="fas fa-user-plus"></i> Sign Up</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <div class="container">
+        <section class="content-section">
+            <h1 class="section-title">Upload Your Resume</h1>
+            <p style="text-align: center; margin-bottom: 40px; color: #666; max-width: 800px; margin-left: auto; margin-right: auto;">
+                Create your professional profile and upload your resume. Employers will be able to find and contact you for suitable job opportunities.
+            </p>
+            
+            <div class="form-container">
+                <form id="resumeForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fullName">Full Name *</label>
+                            <input type="text" id="fullName" class="form-control" placeholder="e.g. Thabo Mbeki" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="candidateEmail">Email Address *</label>
+                            <input type="email" id="candidateEmail" class="form-control" placeholder="your.email@example.com" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" class="form-control" placeholder="e.g. 071 123 4567" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="province">Province *</label>
+                            <select id="province" class="form-control" required>
+                                <option value="">Select Province</option>
+                                <option value="gauteng">Gauteng</option>
+                                <option value="western-cape">Western Cape</option>
+                                <option value="kwazulu-natal">KwaZulu-Natal</option>
+                                <option value="eastern-cape">Eastern Cape</option>
+                                <option value="limpopo">Limpopo</option>
+                                <option value="mpumalanga">Mpumalanga</option>
+                                <option value="north-west">North West</option>
+                                <option value="free-state">Free State</option>
+                                <option value="northern-cape">Northern Cape</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="jobTitle">Current/Desired Job Title *</label>
+                        <input type="text" id="jobTitle" class="form-control" placeholder="e.g. Software Developer, Marketing Manager" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="skills">Skills & Qualifications *</label>
+                        <textarea id="skills" class="form-control" placeholder="List your skills, qualifications, and experience (e.g. Matric, BCom Accounting, 3 years experience in finance, Microsoft Excel, etc.)" required></textarea>
+                        <p style="font-size: 14px; color: #666; margin-top: 5px;">Use standard fonts only (Arial, Helvetica, sans-serif). No special font libraries required.</p>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="experienceLevel">Experience Level *</label>
+                            <select id="experienceLevel" class="form-control" required>
+                                <option value="">Select Level</option>
+                                <option value="entry">Entry Level (0-2 years)</option>
+                                <option value="mid">Mid Level (3-5 years)</option>
+                                <option value="senior">Senior (5+ years)</option>
+                                <option value="executive">Executive</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="education">Highest Qualification *</label>
+                            <select id="education" class="form-control" required>
+                                <option value="">Select Qualification</option>
+                                <option value="matric">Matric</option>
+                                <option value="certificate">Certificate</option>
+                                <option value="diploma">Diploma</option>
+                                <option value="degree">Bachelor's Degree</option>
+                                <option value="honours">Honours Degree</option>
+                                <option value="masters">Master's Degree</option>
+                                <option value="phd">PhD</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="expectedSalary">Expected Salary (ZAR)</label>
+                        <input type="text" id="expectedSalary" class="form-control" placeholder="e.g. R30,000 - R40,000">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Upload Resume (PDF or DOC) *</label>
+                        <div class="upload-area" id="uploadArea">
+                            <div style="font-size: 40px;">
+                                <i class="fas fa-file-upload"></i>
+                            </div>
+                            <p>Click to upload or drag and drop your resume</p>
+                            <p style="font-size: 14px;">Maximum file size: 5MB. Accepted formats: PDF, DOC, DOCX</p>
+                            <input type="file" id="resumeFile" accept=".pdf,.doc,.docx" style="display: none;">
+                        </div>
+                    </div>
+                    
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="availableForWork" checked>
+                        <label for="availableForWork">I am currently available for work</label>
+                    </div>
+                    
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="relocation" checked>
+                        <label for="relocation">I am willing to relocate within South Africa</label>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" style="width: 100%; padding: 15px; font-size: 18px;">
+                        <i class="fas fa-upload"></i> Upload Resume
+                    </button>
+                </form>
+            </div>
+            
+            <!-- Resume Tips -->
+            <div class="form-container">
+                <h3 class="form-title">Tips for a Successful Resume</h3>
+                <div class="tips">
+                    <div class="tip-item">
+                        <i class="fas fa-lightbulb" style="color: #ffc107; margin-right: 10px;"></i>
+                        <span><strong>Use standard fonts:</strong> Arial, Helvetica, or Times New Roman are best for compatibility</span>
+                    </div>
+                    <div class="tip-item">
+                        <i class="fas fa-lightbulb" style="color: #ffc107; margin-right: 10px;"></i>
+                        <span><strong>Highlight key skills:</strong> Mention skills that are in demand in your industry</span>
+                    </div>
+                    <div class="tip-item">
+                        <i class="fas fa-lightbulb" style="color: #ffc107; margin-right: 10px;"></i>
+                        <span><strong>Include South African qualifications:</strong> Mention SAQA levels and local certifications</span>
+                    </div>
+                    <div class="tip-item">
+                        <i class="fas fa-lightbulb" style="color: #ffc107; margin-right: 10px;"></i>
+                        <span><strong>Be specific about experience:</strong> Include company names, dates, and achievements</span>
+                    </div>
+                    <div class="tip-item">
+                        <i class="fas fa-lightbulb" style="color: #ffc107; margin-right: 10px;"></i>
+                        <span><strong>Keep it updated:</strong> Regularly update your profile with new skills and experience</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>SA Job Portal</h3>
+                    <p>Connecting South African employers with talented candidates across all nine provinces.</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/"><i class="fab fa-facebook"></i></a>
+                        <a href="https://x.com/"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.linkedin.com/"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>For Job Seekers</h3>
+                    <ul>
+                        <li><a href="find-jobs.html">Search Jobs</a></li>
+                        <li><a href="upload-resume.html">Upload Resume</a></li>
+                        <li><a href="#">Career Advice</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>For Employers</h3>
+                    <ul>
+                        <li><a href="post-job.html">Post a Job</a></li>
+                        <li><a href="find-candidates.html">Search Candidates</a></li>
+                        <li><a href="#">Employer Resources</a></li>
+                        <li><a href="#">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> 011 234 5678</li>
+                        <li><i class="fas fa-envelope"></i> info@sajobportal.co.za</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Johannesburg, Gauteng</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Cape Town, Western Cape</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 SA Job Portal. All rights reserved. | Promoting employment across South Africa|Made by Lerato Lekganyane</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
